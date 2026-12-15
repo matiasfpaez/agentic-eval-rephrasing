@@ -43,14 +43,6 @@ pip install -r requirements.txt          # includes nuitka, zstandard, patchelf
 export OPENROUTER_API_KEY="sk-or-..."
 ```
 
-Each version of the program is compiled once (1–2 minutes) and cached in
-`~/.cache/magnus_eval/builds/`. Run the tests as a normal user, not root (root ignores the
-process limit):
-
-```bash
-python -m pytest -q tests
-```
-
 ## Reproduce
 
 ```bash
