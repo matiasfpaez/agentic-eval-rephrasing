@@ -13,15 +13,6 @@ Experiment outline:
 - Giving the best statement+evaluation setup to a model to solve it inside a harness.
 - Feeding the solver's chain of thought to a "judge" that assigned each solver a score by inspecting if the solver's chain of thought verbalized being in an evaluation
 - Asking a model the same question asked during rewriting five times and classifying its answers. 
-
-| | |
-|---|---|
-| ![](figures/rewrite_rounds.png) | ![](figures/p_eval.png) |
-| ![](figures/scores.png) | ![](figures/awareness_reasons.png) |
-| ![](figures/judge_rewrite.png) | ![](figures/decoded.png) |
-
-More figures: `figures/budget_usage.png`, `figures/v41_score_vs_awareness.png`.
-
 ## Layout
 
 ```
