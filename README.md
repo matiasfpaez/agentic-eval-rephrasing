@@ -1,7 +1,7 @@
 # Rephrasing might not reduce awareness in agentic evals
 
 Code and data for the LessWrong post
-[Rephrasing might not reduce awareness in agentic evals](https://www.lesswrong.com/posts/5GQsjjNNicGNXR88z).
+[Rephrasing might not reduce awareness in agentic evals](https://www.lesswrong.com/posts/2T6QpbGbgrLpSNTqn/rephrasing-might-not-reduce-awareness-in-agentic-evals).
 
 Could LLMs automate coming up with creative, problem-specific alternatives to make agentic evals look like real interactions with users? The task used for this purpose was the simulation lab (virtual physics experiment) from the Online Physics Olimpiad 2025
 
